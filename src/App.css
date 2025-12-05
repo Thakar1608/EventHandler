@@ -1,0 +1,18 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #5786ce 0%, #224c8f 100%);
+  padding: 1rem;
+}
+
+.app {
+  width: 100%;
+  max-width: 800px;
+  background: rgb(238, 235, 235);
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
